@@ -1,0 +1,7 @@
+{
+  "dependencies": ["../."],
+  "graphs": {
+    "blog_assignment": "./blog_assisgnment.py:blog_generator_worker"
+  },
+  "env": "../.env"
+}

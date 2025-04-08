@@ -1,0 +1,2 @@
+First see the langchain introduction
+then check Udemy GenAI from E drive. It is basics we have to learn that First
