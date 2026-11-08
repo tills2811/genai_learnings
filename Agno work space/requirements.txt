@@ -3,9 +3,14 @@ openai
 python-dotenv
 duckduckgo-search
 pypdf
-lancedb
+lancedb 
 tantivy
-numpy
+streamlit 
 pandas
-pylance
+yfinance
+openai 
+duckduckgo-search 
 yfinance 
+sqlalchemy 
+fastapi[standard]
+

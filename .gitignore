@@ -1,2 +1,9 @@
 venv/
 .env
+# Local envs / caches
+9-Crew AI/crewai/
+__pycache__/
+*.pyc
+.vscode/
+*.db
+.venv/

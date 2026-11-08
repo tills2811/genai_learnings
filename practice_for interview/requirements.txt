@@ -1,0 +1,11 @@
+langchain_core
+langchain_openai
+python-dotenv
+ipykernel
+langchain_community
+bs4
+faiss-cpu
+langchain
+langchain_classic
+wikipedia 
+arxiv
